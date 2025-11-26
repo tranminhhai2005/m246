@@ -1,0 +1,8 @@
+{
+    "http-basic": {
+        "repo.magento.com": {
+            "username": "9695f378350b3603f1cdaaa57ee65ef4",
+            "password": "9b910ed3305000489b76831d156dd01d"
+        }
+    }
+}
